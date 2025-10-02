@@ -1,0 +1,30 @@
+/* styles/custom.css */
+
+/* 1. MENGIMPOR FONT EKSTERNAL */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Perintah @tailwind tetap dipertahankan untuk teori pemisahan CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 2. GAYA DASAR MURNI */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+#hero {
+    /* Gradasi lembut */
+    background: linear-gradient(180deg, #FBCFE8 0%, #FFFFFF 100%);
+}
+
+/* 3. PURE CSS UNTUK TOMBOL (Menggantikan @apply yang bermasalah) */
+.cta-final-style {
+    /* Bayangan default */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06); 
+}
+
+.cta-final-style:hover {
+    /* Bayangan pink kuat saat hover */
+    box-shadow: 0 15px 20px -5px rgba(219, 39, 119, 0.7);
+}

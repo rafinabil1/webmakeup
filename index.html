@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlamourLook - Toko Make Up Online Terbaik</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-pink': '#DB2777', // Rose/Magenta
+                        'secondary-pink': '#FBCFE8', // Light Pink
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <link href="styles/custom.css" rel="stylesheet"> 
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary-pink tracking-wider">
+                Glamour<span class="text-secondary-pink">Look</span>
+            </a>
+            <nav class="hidden md:flex space-x-6 text-gray-700 font-medium">
+                <a href="#about" class="hover:text-primary-pink transition duration-300">Tentang</a>
+                <a href="#products" class="hover:text-primary-pink transition duration-300">Produk</a>
+                <a href="#why-us" class="hover:text-primary-pink transition duration-300">Keunggulan</a>
+                <a href="#testimonials" class="hover:text-primary-pink transition duration-300">Ulasan</a>
+                <a href="#contact" class="hover:text-primary-pink transition duration-300">Kontak</a>
+            </nav>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <section id="hero" class="relative bg-secondary-pink/50 pt-20 pb-24 md:pt-32 md:pb-40">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+        <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                Tampil Percaya Diri dengan <span class="text-primary-pink">GlamourLook</span> ✨
+            </h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-600">
+                Koleksi make up terbaik, aman, dan halal untuk setiap penampilan istimewa Anda. Temukan warna favoritmu sekarang!
+            </p>
+            <div class="mt-8 py-4">
+                <a href="#products" class="inline-block 
+                    bg-primary-pink text-white font-bold py-3 px-8 rounded-full 
+                    transition duration-300 transform hover:scale-105 shadow-md hover:shadow-xl
+                    cta-final-style">
+                    BELANJA SEKARANG
+                </a>
+            </div>
+        </div>
+        </div>
+    
+    <img src="assets/images/hero.jpg" alt="Ilustrasi Toko Make Up" 
+     class="hidden md:block absolute top-32 right-10 
+            rounded-full shadow-2xl object-cover w-96 h-96">
+</section>
+
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+                Tentang <span class="text-primary-pink">GlamourLook</span>
+            </h2>
+            
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2">
+                    <p class="text-gray-600 text-lg mb-4 leading-relaxed">
+                        Sejak tahun 2018, GlamourLook hadir sebagai sahabat setia para pecinta kecantikan. Kami percaya bahwa setiap wanita berhak merasa cantik dan percaya diri. Kami berkomitmen menyediakan produk make up berkualitas tinggi, teruji klinis, dan bersertifikasi halal.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Filosofi kami adalah kecantikan yang autentik. Kami tidak hanya menjual produk, tetapi juga menginspirasi Anda untuk mengekspresikan diri tanpa batas.
+                    </p>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="assets/images/brand-image.jpg" alt="Visi Misi GlamourLook" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-16 md:py-24 bg-pink-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+                Produk <span class="text-primary-pink">Unggulan</span> Kami
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 text-center">
+                    <img src="assets/images/lipstick.jpg" alt="Luxe Matte Lipstick" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Luxe Matte Lipstick</h3>
+                    <p class="text-primary-pink font-bold text-lg mb-3">Rp 89.000</p>
+                    <a href="#" class="text-sm text-white bg-primary-pink hover:bg-pink-600 py-2 px-4 rounded-full transition duration-300">Lihat Detail</a>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 text-center">
+                    <img src="assets/images/eyeshadow.jpg" alt="Aurora Eyeshadow Palette" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Aurora Eyeshadow Palette</h3>
+                    <p class="text-primary-pink font-bold text-lg mb-3">Rp 199.000</p>
+                    <a href="#" class="text-sm text-white bg-primary-pink hover:bg-pink-600 py-2 px-4 rounded-full transition duration-300">Lihat Detail</a>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 text-center">
+                    <img src="assets/images/cushion.jpg" alt="Airy Cushion Foundation" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Airy Cushion Foundation</h3>
+                    <p class="text-primary-pink font-bold text-lg mb-3">Rp 150.000</p>
+                    <a href="#" class="text-sm text-white bg-primary-pink hover:bg-pink-600 py-2 px-4 rounded-full transition duration-300">Lihat Detail</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+                Mengapa Pilih <span class="text-primary-pink">Kami</span>?
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                
+                <div class="p-6">
+                    <div class="text-primary-pink mb-4 mx-auto w-12 h-12 flex items-center justify-center rounded-full bg-pink-100">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.111a9 9 0 11-12.28 0"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">100% Halal & Aman</h3>
+                    <p class="text-gray-600">Semua produk bersertifikasi resmi dan bebas dari bahan berbahaya.</p>
+                </div>
+                
+                <div class="p-6">
+                    <div class="text-primary-pink mb-4 mx-auto w-12 h-12 flex items-center justify-center rounded-full bg-pink-100">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Pengiriman Cepat</h3>
+                    <p class="text-gray-600">Pesanan diproses dan dikirim dalam waktu 1x24 jam.</p>
+                </div>
+
+                <div class="p-6">
+                    <div class="text-primary-pink mb-4 mx-auto w-12 h-12 flex items-center justify-center rounded-full bg-pink-100">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Varian Warna Lengkap</h3>
+                    <p class="text-gray-600">Ratusan pilihan warna yang cocok untuk semua jenis kulit.</p>
+                </div>
+                
+                <div class="p-6">
+                    <div class="text-primary-pink mb-4 mx-auto w-12 h-12 flex items-center justify-center rounded-full bg-pink-100">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Garansi Kepuasan</h3>
+                    <p class="text-gray-600">Jaminan uang kembali jika produk yang diterima tidak sesuai.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-16 md:py-24 bg-secondary-pink/50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+                Apa Kata <span class="text-primary-pink">Pelanggan</span> Kami
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <div class="bg-white p-8 rounded-lg shadow-xl border-t-4 border-primary-pink">
+                    <p class="italic text-gray-700 mb-4">"Saya suka sekali dengan Luxe Matte Lipstick-nya! Pigmentasinya luar biasa dan tahan lama. Packaging-nya juga mewah. Selalu jadi andalan saya."</p>
+                    <div class="flex items-center">
+                        <img src="assets/images/avatar-a.jpg" alt="Avatar Pelanggan" class="w-10 h-10 rounded-full object-cover mr-4">
+                        <div>
+                            <p class="font-bold text-gray-900">Andini P.</p>
+                            <p class="text-sm text-gray-500">Beauty Vlogger</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-xl border-t-4 border-primary-pink">
+                    <p class="italic text-gray-700 mb-4">"Pengiriman super cepat dan produknya dibungkus dengan sangat aman. Airy Cushion Foundation-nya benar-benar terasa ringan di wajah. Puas banget!"</p>
+                    <div class="flex items-center">
+                        <img src="assets/images/avatar-r.jpg" alt="Avatar Pelanggan" class="w-10 h-10 rounded-full object-cover mr-4">
+                        <div>
+                            <p class="font-bold text-gray-900">Riska M.</p>
+                            <p class="text-sm text-gray-500">Mahasiswi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+                Hubungi <span class="text-primary-pink">Kami</span>
+            </h2>
+            
+            <div class="max-w-3xl mx-auto bg-pink-50 p-8 rounded-lg shadow-2xl">
+                <p class="text-center text-lg text-gray-600 mb-6">Punya pertanyaan atau ingin menjadi reseller? Kami siap membantu!</p>
+                
+                <form action="#" method="POST" class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Nama Lengkap</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-primary-pink focus:border-primary-pink" required>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-primary-pink focus:border-primary-pink" required>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700">Pesan Anda</label>
+                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-primary-pink focus:border-primary-pink" required></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="bg-primary-pink hover:bg-pink-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300">
+                            Kirim Pesan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 GlamourLook. All rights reserved. | Dibuat dengan Tailwind CSS.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
